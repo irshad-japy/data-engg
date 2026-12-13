@@ -1,0 +1,1 @@
+SELECT DISTINCT dept FROM employees WHERE dept IS NOT NULL ORDER BY dept;

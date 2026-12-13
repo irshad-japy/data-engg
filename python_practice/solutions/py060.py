@@ -1,0 +1,10 @@
+data = ([1,2],[1,2,3])
+print("Input:", repr(data))
+a,b = map(set,data)
+print("Stage 1:", 'a', repr(a), 'b', repr(b))
+result = (a<=b,3 in a)
+print("Stage 2:", 'result', repr(result))
+
+EXPECTED = (True, False)
+assert result == EXPECTED, (result, EXPECTED)
+print("Final:", repr(result))

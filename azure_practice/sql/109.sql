@@ -1,0 +1,1 @@
+SELECT name,CASE WHEN salary IS NULL THEN 'Unknown' WHEN salary>=100 THEN 'High' ELSE 'Standard' END AS band FROM employees ORDER BY id;

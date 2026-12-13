@@ -1,0 +1,1 @@
+SELECT id FROM incoming INTERSECT SELECT id FROM target ORDER BY id;

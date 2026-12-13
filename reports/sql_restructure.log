@@ -1,0 +1,412 @@
+
+101: PASS name | salary
+Ana | 120
+Ben | 80
+Cara | 80
+
+102: PASS dept
+HR
+IT
+
+103: PASS name | salary
+Ana | 120
+Ben | 80
+
+104: PASS name | salary
+Ben | 80
+Cara | 80
+Dev | 70
+Eva | 60
+
+105: PASS name | dept
+Ana | IT
+Ben | IT
+Cara | IT
+Dev | HR
+Eva | HR
+
+106: PASS name
+Ana
+
+107: PASS name
+Fox
+
+108: PASS name | salary_display
+Ana | 120
+Ben | 80
+Cara | 80
+Dev | 70
+Eva | 60
+Fox | 0
+
+109: PASS name | band
+Ana | High
+Ben | Standard
+Cara | Standard
+Dev | Standard
+Eva | Standard
+Fox | Unknown
+
+110: PASS staff | known
+6 | 5
+
+111: PASS revenue
+340
+
+112: PASS dept | avg_salary
+HR | 65.0
+IT | 93.33333333333333
+
+113: PASS low | high
+60 | 120
+
+114: PASS dept | n
+IT | 3
+
+115: PASS customer | product | total
+A | P1 | 130
+A | P2 | 50
+B | P1 | 90
+B | P2 | 70
+
+116: PASS name | label
+Ana | Technology
+Ben | Technology
+Cara | Technology
+Dev | People
+Eva | People
+
+117: PASS name | label
+Ana | Technology
+Ben | Technology
+Cara | Technology
+Dev | People
+Eva | People
+Fox | NULL
+
+118: PASS dept
+FIN
+
+119: PASS name | dept
+NULL | FIN
+Ana | IT
+Ben | IT
+Cara | IT
+Dev | HR
+Eva | HR
+Fox | NULL
+
+120: PASS name | manager
+Ana | NULL
+Ben | Ana
+Cara | Ana
+Dev | NULL
+Eva | Dev
+Fox | Ana
+
+121: PASS customer | product
+A | P1
+A | P2
+B | P1
+B | P2
+C | P1
+C | P2
+
+122: PASS customer
+A
+B
+
+123: PASS customer
+C
+
+124: PASS id
+1
+2
+7
+8
+
+125: PASS id
+1
+1
+1
+2
+2
+2
+7
+8
+
+126: PASS id
+1
+2
+
+127: PASS id
+7
+
+128: PASS name | salary
+Ana | 120
+
+129: PASS name | salary
+Ana | 120
+Dev | 70
+
+130: PASS second_salary
+80
+
+131: PASS salary
+70
+
+132: PASS id | n
+1 | 2
+2 | 2
+
+133: PASS id | name | salary | updated
+1 | Ana | 100 | 2026-01-01
+1 | Ana | 120 | 2026-01-02
+2 | Ben | 80 | 2026-01-01
+7 | Gia | 95 | 2026-01-03
+
+134: PASS id | name | salary
+1 | Ana | 120
+2 | Ben | 80
+7 | Gia | 95
+
+135: PASS customer | total
+A | 180
+B | 160
+
+136: PASS month | total
+2026-01 | 250
+2026-02 | 90
+
+137: PASS id | day | amount
+1 | 2026-01-01 | 100
+2 | 2026-01-02 | 50
+3 | 2026-01-05 | 30
+4 | 2026-01-02 | 70
+
+138: PASS id | days
+1 | 0
+2 | 1
+3 | 4
+4 | 1
+5 | 31
+
+139: PASS id | normalized
+1 | ANA
+2 | BEN
+3 | CARA
+4 | DEV
+5 | EVA
+6 | FOX
+
+140: PASS customer | p1 | p2
+A | 130 | 50
+B | 90 | 70
+
+141: PASS product | pct
+P1 | 64.71
+P2 | 35.29
+
+142: PASS metric
+NULL
+
+143: PASS customer | orders
+A | 3
+B | 2
+C | 0
+
+144: PASS id | name | salary | updated
+1 | Ana | 120 | 2026-01-02
+7 | Gia | 95 | 2026-01-03
+
+145: PASS id | customer | product | day | amount
+4 | B | P2 | 2026-01-02 | 70
+5 | B | P1 | 2026-02-01 | 90
+
+146: PASS id | old_salary | new_salary
+1 | 100 | 120
+
+147: PASS id | name | salary
+1 | Ana | 120
+2 | Ben | 80
+7 | Gia | 95
+8 | Hal | 50
+
+148: PASS id | name | salary | valid_from | valid_to
+1 | Ana | 100 | 2026-01-01 | 2026-01-02
+1 | Ana | 120 | 2026-01-02 | NULL
+
+149: PASS check_name | failures
+missing_salary | 1
+duplicate_keys | 2
+
+150: PASS source_total | grouped_total | difference
+340 | 340 | 0
+
+151: PASS name | salary | rn
+Ana | 120 | 1
+Ben | 80 | 2
+Cara | 80 | 3
+Dev | 70 | 4
+Eva | 60 | 5
+
+152: PASS name | dept | salary | rn
+Dev | HR | 70 | 1
+Ana | IT | 120 | 1
+
+153: PASS name | salary | rnk
+Ana | 120 | 1
+Ben | 80 | 2
+Cara | 80 | 2
+Dev | 70 | 4
+Eva | 60 | 5
+
+154: PASS name | salary | rnk
+Ana | 120 | 1
+Ben | 80 | 2
+Cara | 80 | 2
+Dev | 70 | 3
+Eva | 60 | 4
+
+155: PASS name | salary | rn | rnk | dr
+Ana | 120 | 1 | 1 | 1
+Ben | 80 | 2 | 2 | 2
+Cara | 80 | 3 | 2 | 2
+Dev | 70 | 4 | 4 | 3
+Eva | 60 | 5 | 5 | 4
+
+156: PASS name | dept | salary | dr
+Dev | HR | 70 | 1
+Eva | HR | 60 | 2
+Ana | IT | 120 | 1
+Ben | IT | 80 | 2
+Cara | IT | 80 | 2
+
+157: PASS name | salary | dr
+Ben | 80 | 2
+Cara | 80 | 2
+
+158: PASS customer | id | amount | previous
+A | 1 | 100 | NULL
+A | 2 | 50 | 100
+A | 3 | 30 | 50
+B | 4 | 70 | NULL
+B | 5 | 90 | 70
+
+159: PASS customer | id | amount | next_amount
+A | 1 | 100 | 50
+A | 2 | 50 | 30
+A | 3 | 30 | NULL
+B | 4 | 70 | 90
+B | 5 | 90 | NULL
+
+160: PASS customer | id | amount | delta
+A | 1 | 100 | NULL
+A | 2 | 50 | -50
+A | 3 | 30 | -20
+B | 4 | 70 | NULL
+B | 5 | 90 | 20
+
+161: PASS customer | id | pct
+A | 1 | NULL
+A | 2 | -50.0
+A | 3 | -40.0
+B | 4 | NULL
+B | 5 | 28.57
+
+162: PASS customer | id | amount | running
+A | 1 | 100 | 100
+A | 2 | 50 | 150
+A | 3 | 30 | 180
+B | 4 | 70 | 70
+B | 5 | 90 | 160
+
+163: PASS customer | id | amount | moving_avg
+A | 1 | 100 | 100.0
+A | 2 | 50 | 75.0
+A | 3 | 30 | 60.0
+B | 4 | 70 | 70.0
+B | 5 | 90 | 80.0
+
+164: PASS customer | id | day | avg7
+A | 1 | 2026-01-01 | 100.0
+A | 2 | 2026-01-02 | 75.0
+A | 3 | 2026-01-05 | 60.0
+B | 4 | 2026-01-02 | 70.0
+B | 5 | 2026-02-01 | 90.0
+
+165: PASS customer | id | amount | first_amount
+A | 1 | 100 | 100
+A | 2 | 50 | 100
+A | 3 | 30 | 100
+B | 4 | 70 | 70
+B | 5 | 90 | 70
+
+166: PASS customer | id | amount | last_amount
+A | 1 | 100 | 30
+A | 2 | 50 | 30
+A | 3 | 30 | 30
+B | 4 | 70 | 90
+B | 5 | 90 | 90
+
+167: PASS name | salary | bucket
+Ana | 120 | 1
+Ben | 80 | 1
+Cara | 80 | 2
+Dev | 70 | 3
+Eva | 60 | 4
+
+168: PASS name | salary | pr
+Eva | 60 | 0.0
+Dev | 70 | 0.25
+Ben | 80 | 0.5
+Cara | 80 | 0.5
+Ana | 120 | 1.0
+
+169: PASS name | salary | cd
+Eva | 60 | 0.2
+Dev | 70 | 0.4
+Ben | 80 | 0.8
+Cara | 80 | 0.8
+Ana | 120 | 1.0
+
+170: PASS name | dept | salary | dept_total
+Dev | HR | 70 | 130
+Eva | HR | 60 | 130
+Ana | IT | 120 | 280
+Ben | IT | 80 | 280
+Cara | IT | 80 | 280
+
+171: PASS name | dept | pct
+Dev | HR | 53.85
+Eva | HR | 46.15
+Ana | IT | 42.86
+Ben | IT | 28.57
+Cara | IT | 28.57
+
+172: PASS name | salary | row_total | range_total
+Eva | 60 | 60 | 60
+Dev | 70 | 130 | 130
+Ben | 80 | 210 | 290
+Cara | 80 | 290 | 290
+Ana | 120 | 410 | 410
+
+173: PASS id | name | salary | updated
+1 | Ana | 120 | 2026-01-02
+2 | Ben | 80 | 2026-01-01
+7 | Gia | 95 | 2026-01-03
+
+174: PASS customer | id | day | session_id
+A | 1 | 2026-01-01 | 1
+A | 2 | 2026-01-02 | 1
+A | 3 | 2026-01-05 | 2
+B | 4 | 2026-01-02 | 1
+B | 5 | 2026-02-01 | 2
+
+175: PASS customer | start_day | end_day | days
+A | 2026-01-01 | 2026-01-02 | 2
+A | 2026-01-05 | 2026-01-05 | 1
+B | 2026-01-02 | 2026-01-02 | 1
+B | 2026-02-01 | 2026-02-01 | 1
+
+75 SQL exercises passed snapshot comparison

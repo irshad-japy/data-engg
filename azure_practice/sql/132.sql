@@ -1,0 +1,1 @@
+SELECT id,COUNT(*) AS n FROM incoming GROUP BY id HAVING COUNT(*)>1 ORDER BY id;

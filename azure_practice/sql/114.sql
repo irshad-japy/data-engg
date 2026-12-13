@@ -1,0 +1,1 @@
+SELECT dept,COUNT(*) AS n FROM employees WHERE dept IS NOT NULL GROUP BY dept HAVING COUNT(*)>=3;

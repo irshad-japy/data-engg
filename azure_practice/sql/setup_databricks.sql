@@ -1,0 +1,12 @@
+CREATE TABLE employees(id INTEGER,name STRING,dept STRING,salary INTEGER,manager_id INTEGER,hire_date STRING);
+INSERT INTO employees VALUES (1,'Ana','IT',120,NULL,'2024-01-01'),(2,'Ben','IT',80,1,'2024-02-01'),(3,'Cara','IT',80,1,'2024-03-01'),(4,'Dev','HR',70,NULL,'2024-01-15'),(5,'Eva','HR',60,4,'2024-04-01'),(6,'Fox',NULL,NULL,1,'2024-05-01');
+CREATE TABLE departments(dept STRING,label STRING);
+INSERT INTO departments VALUES ('IT','Technology'),('HR','People'),('FIN','Finance');
+CREATE TABLE sales(id INTEGER,customer STRING,product STRING,day STRING,amount INTEGER);
+INSERT INTO sales VALUES (1,'A','P1','2026-01-01',100),(2,'A','P2','2026-01-02',50),(3,'A','P1','2026-01-05',30),(4,'B','P2','2026-01-02',70),(5,'B','P1','2026-02-01',90);
+CREATE TABLE customers(customer STRING,city STRING);
+INSERT INTO customers VALUES ('A','Dubai'),('B','Riyadh'),('C','Doha');
+CREATE TABLE incoming(id INTEGER,name STRING,salary INTEGER,updated STRING);
+INSERT INTO incoming VALUES (1,'Ana',100,'2026-01-01'),(1,'Ana',120,'2026-01-02'),(2,'Ben',80,'2026-01-01'),(2,'Ben',80,'2026-01-01'),(7,'Gia',95,'2026-01-03');
+CREATE TABLE target(id INTEGER,name STRING,salary INTEGER);
+INSERT INTO target VALUES (1,'Ana',100),(2,'Ben',80),(8,'Hal',50);

@@ -1,0 +1,1 @@
+WITH r AS (SELECT *,ROW_NUMBER() OVER(PARTITION BY id ORDER BY updated DESC) AS rn FROM (SELECT DISTINCT * FROM incoming)) SELECT id,name,salary,updated FROM r WHERE rn=1 ORDER BY id;

@@ -1,0 +1,6 @@
+order_id,customer,product,country,day,amount,delivered
+1,A,P1,US,2026-01-01,100,2026-01-03
+2,A,P2,USA,2026-01-02,50,2026-01-04
+3,B,P1,United States,2026-01-02,70,2026-01-03
+4,A,P1,US,2026-01-05,30,2026-01-06
+5,B,P2,UK,2026-02-01,90,2026-02-03

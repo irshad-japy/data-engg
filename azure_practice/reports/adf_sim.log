@@ -1,0 +1,9 @@
+INPUT [{'order_id': '1', 'customer': 'A', 'product': 'P1', 'country': 'US', 'day': '2026-01-01', 'amount': '100', 'delivered': '2026-01-03'}, {'order_id': '2', 'customer': 'A', 'product': 'P2', 'country': 'USA', 'day': '2026-01-02', 'amount': '50', 'delivered': '2026-01-04'}, {'order_id': '3', 'customer': 'B', 'product': 'P1', 'country': 'United States', 'day': '2026-01-02', 'amount': '70', 'delivered': '2026-01-03'}, {'order_id': '4', 'customer': 'A', 'product': 'P1', 'country': 'US', 'day': '2026-01-05', 'amount': '30', 'delivered': '2026-01-06'}, {'order_id': '5', 'customer': 'B', 'product': 'P2', 'country': 'UK', 'day': '2026-02-01', 'amount': '90', 'delivered': '2026-02-03'}]
+COPY 5
+LOOKUP ['sales', 'departments']
+FOREACH sales
+FOREACH departments
+GET METADATA ['sales.csv']
+WATERMARK 3 5 [(4, 30), (5, 90)]
+ARCHIVE verified; source removed inside temporary sandbox
+PASS local simulation only
