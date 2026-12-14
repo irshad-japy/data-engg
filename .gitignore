@@ -6,3 +6,5 @@ __pycache__/
 .ipynb_checkpoints/
 .idea/sonarlint/
 .env
+python_practice_zip
+/python_practice/reports/

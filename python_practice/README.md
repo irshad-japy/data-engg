@@ -16,6 +16,8 @@ bash 02_RUN_PYTHON.sh 69
 bash 02_RUN_PYTHON.sh all
 ```
 
+Select a method: `bash 02_RUN_PYTHON.sh 4 --method 2`. Use `--method all` or omit the flag for every method of an exercise.
+
 Direct execution: `uv run solutions/py069.py`. Every script prints input, intermediate values where applicable, final output and checks an independently specified expected result with an assertion. Loop stages show completed loop state; individual iterations are not all traced. One-expression exercises may have only one transformation. Sets are unordered; intermediate set displays can vary while final sorted output stays reproducible. Edge-case notes identify additional tests to try; they are not automatically verified unless represented by the sample input.
 
 ## Suggested study schedule (five problems/day)
