@@ -1,0 +1,33 @@
+{
+  "name": "PL_SQL150",
+  "properties": {
+    "description": "Compare raw revenue with the sum of customer totals. A nonzero difference signals a mismatch.",
+    "parameters": {
+      "notebookPath": {
+        "type": "String",
+        "defaultValue": "/Shared/SQL150"
+      }
+    },
+    "activities": [
+      {
+        "name": "Run_SQL150",
+        "type": "DatabricksNotebook",
+        "dependsOn": [],
+        "policy": {
+          "timeout": "0.00:30:00",
+          "retry": 0
+        },
+        "linkedServiceName": {
+          "referenceName": "LS_Databricks",
+          "type": "LinkedServiceReference"
+        },
+        "typeProperties": {
+          "notebookPath": {
+            "value": "@pipeline().parameters.notebookPath",
+            "type": "Expression"
+          }
+        }
+      }
+    ]
+  }
+}

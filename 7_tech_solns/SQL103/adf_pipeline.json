@@ -1,0 +1,33 @@
+{
+  "name": "PL_SQL103",
+  "properties": {
+    "description": "Take two people. Break a salary tie by choosing the smaller employee ID first.",
+    "parameters": {
+      "notebookPath": {
+        "type": "String",
+        "defaultValue": "/Shared/SQL103"
+      }
+    },
+    "activities": [
+      {
+        "name": "Run_SQL103",
+        "type": "DatabricksNotebook",
+        "dependsOn": [],
+        "policy": {
+          "timeout": "0.00:30:00",
+          "retry": 0
+        },
+        "linkedServiceName": {
+          "referenceName": "LS_Databricks",
+          "type": "LinkedServiceReference"
+        },
+        "typeProperties": {
+          "notebookPath": {
+            "value": "@pipeline().parameters.notebookPath",
+            "type": "Expression"
+          }
+        }
+      }
+    ]
+  }
+}

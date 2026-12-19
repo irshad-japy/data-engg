@@ -1,0 +1,8 @@
+flowchart TD
+    S1["employees"]
+    S1 --> S2["dept IS NOT NULL"]
+    S2 --> S3["GROUP BY dept"]
+    S3 --> S4["HAVING COUNT(*) >= 3"]
+    S4 --> S5["dept, n"]
+    classDef default fill:#e4f3ff,stroke:#92bddc,color:#004f87,rx:14,ry:14
+    style S5 fill:#def6ed,stroke:#74bda5,color:#105849

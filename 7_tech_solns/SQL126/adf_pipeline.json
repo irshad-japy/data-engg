@@ -1,0 +1,33 @@
+{
+  "name": "PL_SQL126",
+  "properties": {
+    "description": "Keep each shared ID once.",
+    "parameters": {
+      "notebookPath": {
+        "type": "String",
+        "defaultValue": "/Shared/SQL126"
+      }
+    },
+    "activities": [
+      {
+        "name": "Run_SQL126",
+        "type": "DatabricksNotebook",
+        "dependsOn": [],
+        "policy": {
+          "timeout": "0.00:30:00",
+          "retry": 0
+        },
+        "linkedServiceName": {
+          "referenceName": "LS_Databricks",
+          "type": "LinkedServiceReference"
+        },
+        "typeProperties": {
+          "notebookPath": {
+            "value": "@pipeline().parameters.notebookPath",
+            "type": "Expression"
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "PL_SQL168",
+  "properties": {
+    "description": "Subtract one from the first position of each tie and divide by the row count minus one. A singleton scores zero.",
+    "parameters": {
+      "notebookPath": {
+        "type": "String",
+        "defaultValue": "/Shared/SQL168"
+      }
+    },
+    "activities": [
+      {
+        "name": "Run_SQL168",
+        "type": "DatabricksNotebook",
+        "dependsOn": [],
+        "policy": {
+          "timeout": "0.00:30:00",
+          "retry": 0
+        },
+        "linkedServiceName": {
+          "referenceName": "LS_Databricks",
+          "type": "LinkedServiceReference"
+        },
+        "typeProperties": {
+          "notebookPath": {
+            "value": "@pipeline().parameters.notebookPath",
+            "type": "Expression"
+          }
+        }
+      }
+    ]
+  }
+}

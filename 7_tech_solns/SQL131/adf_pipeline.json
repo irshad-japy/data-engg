@@ -1,0 +1,33 @@
+{
+  "name": "PL_SQL131",
+  "properties": {
+    "description": "Count distinct pay levels. Skip the first two and take one value. Both 80s consume just one position.",
+    "parameters": {
+      "notebookPath": {
+        "type": "String",
+        "defaultValue": "/Shared/SQL131"
+      }
+    },
+    "activities": [
+      {
+        "name": "Run_SQL131",
+        "type": "DatabricksNotebook",
+        "dependsOn": [],
+        "policy": {
+          "timeout": "0.00:30:00",
+          "retry": 0
+        },
+        "linkedServiceName": {
+          "referenceName": "LS_Databricks",
+          "type": "LinkedServiceReference"
+        },
+        "typeProperties": {
+          "notebookPath": {
+            "value": "@pipeline().parameters.notebookPath",
+            "type": "Expression"
+          }
+        }
+      }
+    ]
+  }
+}

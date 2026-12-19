@@ -1,0 +1,36 @@
+{
+  "columns": [
+    "name",
+    "dept"
+  ],
+  "rows": [
+    [
+      null,
+      "FIN"
+    ],
+    [
+      "Ana",
+      "IT"
+    ],
+    [
+      "Ben",
+      "IT"
+    ],
+    [
+      "Cara",
+      "IT"
+    ],
+    [
+      "Dev",
+      "HR"
+    ],
+    [
+      "Eva",
+      "HR"
+    ],
+    [
+      "Fox",
+      null
+    ]
+  ]
+}

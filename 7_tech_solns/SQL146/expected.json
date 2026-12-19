@@ -1,0 +1,14 @@
+{
+  "columns": [
+    "id",
+    "old_salary",
+    "new_salary"
+  ],
+  "rows": [
+    [
+      1,
+      100,
+      120
+    ]
+  ]
+}

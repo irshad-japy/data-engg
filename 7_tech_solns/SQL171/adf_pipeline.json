@@ -1,0 +1,33 @@
+{
+  "name": "PL_SQL171",
+  "properties": {
+    "description": "Divide each salary by its own department total. Guard a zero total and round the percentage.",
+    "parameters": {
+      "notebookPath": {
+        "type": "String",
+        "defaultValue": "/Shared/SQL171"
+      }
+    },
+    "activities": [
+      {
+        "name": "Run_SQL171",
+        "type": "DatabricksNotebook",
+        "dependsOn": [],
+        "policy": {
+          "timeout": "0.00:30:00",
+          "retry": 0
+        },
+        "linkedServiceName": {
+          "referenceName": "LS_Databricks",
+          "type": "LinkedServiceReference"
+        },
+        "typeProperties": {
+          "notebookPath": {
+            "value": "@pipeline().parameters.notebookPath",
+            "type": "Expression"
+          }
+        }
+      }
+    ]
+  }
+}

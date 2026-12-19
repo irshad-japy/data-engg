@@ -1,0 +1,16 @@
+{
+  "columns": [
+    "check_name",
+    "failures"
+  ],
+  "rows": [
+    [
+      "missing_salary",
+      1
+    ],
+    [
+      "duplicate_keys",
+      2
+    ]
+  ]
+}

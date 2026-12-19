@@ -1,0 +1,33 @@
+{
+  "name": "PL_SQL134",
+  "properties": {
+    "description": "Find the maximum update date within each ID. Keep distinct rows on that date.",
+    "parameters": {
+      "notebookPath": {
+        "type": "String",
+        "defaultValue": "/Shared/SQL134"
+      }
+    },
+    "activities": [
+      {
+        "name": "Run_SQL134",
+        "type": "DatabricksNotebook",
+        "dependsOn": [],
+        "policy": {
+          "timeout": "0.00:30:00",
+          "retry": 0
+        },
+        "linkedServiceName": {
+          "referenceName": "LS_Databricks",
+          "type": "LinkedServiceReference"
+        },
+        "typeProperties": {
+          "notebookPath": {
+            "value": "@pipeline().parameters.notebookPath",
+            "type": "Expression"
+          }
+        }
+      }
+    ]
+  }
+}

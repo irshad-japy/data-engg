@@ -1,0 +1,9 @@
+flowchart TD
+    S1["employees"]
+    S1 --> S2["dept = 'FIN'"]
+    S2 --> S3["COUNT(*)"]
+    S3 --> S4["NULLIF(count, 0)"]
+    S4 --> S5["Safe division"]
+    S5 --> S6["NULL"]
+    classDef default fill:#e4f3ff,stroke:#92bddc,color:#004f87,rx:14,ry:14
+    style S6 fill:#def6ed,stroke:#74bda5,color:#105849

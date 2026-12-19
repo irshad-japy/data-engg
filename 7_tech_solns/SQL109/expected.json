@@ -1,0 +1,32 @@
+{
+  "columns": [
+    "name",
+    "band"
+  ],
+  "rows": [
+    [
+      "Ana",
+      "High"
+    ],
+    [
+      "Ben",
+      "Standard"
+    ],
+    [
+      "Cara",
+      "Standard"
+    ],
+    [
+      "Dev",
+      "Standard"
+    ],
+    [
+      "Eva",
+      "Standard"
+    ],
+    [
+      "Fox",
+      "Unknown"
+    ]
+  ]
+}

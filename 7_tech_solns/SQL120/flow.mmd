@@ -1,0 +1,8 @@
+flowchart TD
+    S1["employees e and m"]
+    S1 --> S2["e.manager_id = m.id"]
+    S2 --> S3["LEFT JOIN"]
+    S3 --> S4["NULL manager"]
+    S4 --> S5["name, manager"]
+    classDef default fill:#e4f3ff,stroke:#92bddc,color:#004f87,rx:14,ry:14
+    style S5 fill:#def6ed,stroke:#74bda5,color:#105849

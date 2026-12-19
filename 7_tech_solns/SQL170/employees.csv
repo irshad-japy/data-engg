@@ -1,0 +1,7 @@
+id,name,dept,salary,manager_id,hire_date
+1,Ana,IT,120,,2024-01-01
+2,Ben,IT,80,1,2024-02-01
+3,Cara,IT,80,1,2024-03-01
+4,Dev,HR,70,,2024-01-15
+5,Eva,HR,60,4,2024-04-01
+6,Fox,,,1,2024-05-01

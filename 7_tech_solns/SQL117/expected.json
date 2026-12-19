@@ -1,0 +1,32 @@
+{
+  "columns": [
+    "name",
+    "label"
+  ],
+  "rows": [
+    [
+      "Ana",
+      "Technology"
+    ],
+    [
+      "Ben",
+      "Technology"
+    ],
+    [
+      "Cara",
+      "Technology"
+    ],
+    [
+      "Dev",
+      "People"
+    ],
+    [
+      "Eva",
+      "People"
+    ],
+    [
+      "Fox",
+      null
+    ]
+  ]
+}

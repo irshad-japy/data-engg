@@ -1,0 +1,22 @@
+{
+  "columns": [
+    "name",
+    "dept",
+    "salary",
+    "rn"
+  ],
+  "rows": [
+    [
+      "Dev",
+      "HR",
+      70,
+      1
+    ],
+    [
+      "Ana",
+      "IT",
+      120,
+      1
+    ]
+  ]
+}

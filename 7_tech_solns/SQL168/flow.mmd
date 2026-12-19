@@ -1,0 +1,9 @@
+flowchart TD
+    S1["Known salaries"]
+    S1 --> S2["salary ASC"]
+    S2 --> S3["PERCENT_RANK()"]
+    S3 --> S4["Relative position"]
+    S4 --> S5["ROUND to 2 places"]
+    S5 --> S6["Percent rank"]
+    classDef default fill:#e4f3ff,stroke:#92bddc,color:#004f87,rx:14,ry:14
+    style S6 fill:#def6ed,stroke:#74bda5,color:#105849

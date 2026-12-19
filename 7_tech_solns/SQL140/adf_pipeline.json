@@ -1,0 +1,33 @@
+{
+  "name": "PL_SQL140",
+  "properties": {
+    "description": "Give each product its own amount column. Insert zero for other products before summing by customer.",
+    "parameters": {
+      "notebookPath": {
+        "type": "String",
+        "defaultValue": "/Shared/SQL140"
+      }
+    },
+    "activities": [
+      {
+        "name": "Run_SQL140",
+        "type": "DatabricksNotebook",
+        "dependsOn": [],
+        "policy": {
+          "timeout": "0.00:30:00",
+          "retry": 0
+        },
+        "linkedServiceName": {
+          "referenceName": "LS_Databricks",
+          "type": "LinkedServiceReference"
+        },
+        "typeProperties": {
+          "notebookPath": {
+            "value": "@pipeline().parameters.notebookPath",
+            "type": "Expression"
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "PL_SQL170",
+  "properties": {
+    "description": "Attach the departmental total to every paid employee without collapsing individual rows.",
+    "parameters": {
+      "notebookPath": {
+        "type": "String",
+        "defaultValue": "/Shared/SQL170"
+      }
+    },
+    "activities": [
+      {
+        "name": "Run_SQL170",
+        "type": "DatabricksNotebook",
+        "dependsOn": [],
+        "policy": {
+          "timeout": "0.00:30:00",
+          "retry": 0
+        },
+        "linkedServiceName": {
+          "referenceName": "LS_Databricks",
+          "type": "LinkedServiceReference"
+        },
+        "typeProperties": {
+          "notebookPath": {
+            "value": "@pipeline().parameters.notebookPath",
+            "type": "Expression"
+          }
+        }
+      }
+    ]
+  }
+}

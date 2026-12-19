@@ -1,0 +1,14 @@
+{
+  "columns": [
+    "source_total",
+    "grouped_total",
+    "difference"
+  ],
+  "rows": [
+    [
+      340,
+      340,
+      0
+    ]
+  ]
+}

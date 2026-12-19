@@ -1,0 +1,12 @@
+{
+  "columns": [
+    "name",
+    "salary"
+  ],
+  "rows": [
+    [
+      "Ana",
+      120
+    ]
+  ]
+}

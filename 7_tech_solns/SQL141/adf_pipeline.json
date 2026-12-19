@@ -1,0 +1,33 @@
+{
+  "name": "PL_SQL141",
+  "properties": {
+    "description": "Divide each product subtotal by total revenue across all products. Convert to percentages before rounding.",
+    "parameters": {
+      "notebookPath": {
+        "type": "String",
+        "defaultValue": "/Shared/SQL141"
+      }
+    },
+    "activities": [
+      {
+        "name": "Run_SQL141",
+        "type": "DatabricksNotebook",
+        "dependsOn": [],
+        "policy": {
+          "timeout": "0.00:30:00",
+          "retry": 0
+        },
+        "linkedServiceName": {
+          "referenceName": "LS_Databricks",
+          "type": "LinkedServiceReference"
+        },
+        "typeProperties": {
+          "notebookPath": {
+            "value": "@pipeline().parameters.notebookPath",
+            "type": "Expression"
+          }
+        }
+      }
+    ]
+  }
+}

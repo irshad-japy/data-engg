@@ -1,5 +1,7 @@
 # data-engg
 
+[Start here — seven technologies, 75 SQL lessons and individual YouTube ZIPs](7_tech_solns/README.md) · [Lesson index](7_tech_solns/INDEX.md)
+
 One shared uv project for Azure and Python practice on WSL2 (Python 3.12).
 
 ## Setup from the repository root
@@ -10,7 +12,7 @@ uv --version
 bash 01_SETUP.sh
 ```
 
-The setup script installs Python 3.12 and runs `uv sync`, creating root `.venv/` and `uv.lock`. Do not initialize an existing project again. For a new project only, use `uv init --python 3.12`, `uv add pyspark==3.5.3 delta-spark==3.2.1`, `uv sync`, and `uv run <command>`.
+The setup script installs Python 3.12 and runs `uv sync`, creating root `.venv/` and `uv.lock`. Do not initialize an existing project again. For a new project only, use `uv init --python 3.12`, `uv add pyspark==3.5.3 delta-spark==3.2.1 pandas==2.3.3`, `uv sync`, and `uv run <command>`.
 
 For Spark exercises, install Java 17 separately: `sudo apt update && sudo apt install -y openjdk-17-jdk`.
 

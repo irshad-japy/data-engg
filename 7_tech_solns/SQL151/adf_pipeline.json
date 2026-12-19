@@ -1,0 +1,33 @@
+{
+  "name": "PL_SQL151",
+  "properties": {
+    "description": "Number people from one. Use ID to put Ben before Cara when salaries tie.",
+    "parameters": {
+      "notebookPath": {
+        "type": "String",
+        "defaultValue": "/Shared/SQL151"
+      }
+    },
+    "activities": [
+      {
+        "name": "Run_SQL151",
+        "type": "DatabricksNotebook",
+        "dependsOn": [],
+        "policy": {
+          "timeout": "0.00:30:00",
+          "retry": 0
+        },
+        "linkedServiceName": {
+          "referenceName": "LS_Databricks",
+          "type": "LinkedServiceReference"
+        },
+        "typeProperties": {
+          "notebookPath": {
+            "value": "@pipeline().parameters.notebookPath",
+            "type": "Expression"
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+flowchart TD
+    S1["employees"]
+    S1 --> S2["dept IN ('IT', 'HR')"]
+    S2 --> S3["ORDER BY id"]
+    S3 --> S4["name, dept"]
+    classDef default fill:#e4f3ff,stroke:#92bddc,color:#004f87,rx:14,ry:14
+    style S4 fill:#def6ed,stroke:#74bda5,color:#105849

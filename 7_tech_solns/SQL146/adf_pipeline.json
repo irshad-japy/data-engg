@@ -1,0 +1,33 @@
+{
+  "name": "PL_SQL146",
+  "properties": {
+    "description": "Join latest pay to existing IDs. Keep only known salaries that changed, excluding new IDs.",
+    "parameters": {
+      "notebookPath": {
+        "type": "String",
+        "defaultValue": "/Shared/SQL146"
+      }
+    },
+    "activities": [
+      {
+        "name": "Run_SQL146",
+        "type": "DatabricksNotebook",
+        "dependsOn": [],
+        "policy": {
+          "timeout": "0.00:30:00",
+          "retry": 0
+        },
+        "linkedServiceName": {
+          "referenceName": "LS_Databricks",
+          "type": "LinkedServiceReference"
+        },
+        "typeProperties": {
+          "notebookPath": {
+            "value": "@pipeline().parameters.notebookPath",
+            "type": "Expression"
+          }
+        }
+      }
+    ]
+  }
+}

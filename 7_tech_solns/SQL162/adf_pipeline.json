@@ -1,0 +1,33 @@
+{
+  "name": "PL_SQL162",
+  "properties": {
+    "description": "Accumulate amounts from the first customer order through the current row. Restart for B.",
+    "parameters": {
+      "notebookPath": {
+        "type": "String",
+        "defaultValue": "/Shared/SQL162"
+      }
+    },
+    "activities": [
+      {
+        "name": "Run_SQL162",
+        "type": "DatabricksNotebook",
+        "dependsOn": [],
+        "policy": {
+          "timeout": "0.00:30:00",
+          "retry": 0
+        },
+        "linkedServiceName": {
+          "referenceName": "LS_Databricks",
+          "type": "LinkedServiceReference"
+        },
+        "typeProperties": {
+          "notebookPath": {
+            "value": "@pipeline().parameters.notebookPath",
+            "type": "Expression"
+          }
+        }
+      }
+    ]
+  }
+}

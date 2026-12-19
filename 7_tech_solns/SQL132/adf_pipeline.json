@@ -1,0 +1,33 @@
+{
+  "name": "PL_SQL132",
+  "properties": {
+    "description": "Count records for each ID. Keep IDs that occur more than once even if the salaries differ.",
+    "parameters": {
+      "notebookPath": {
+        "type": "String",
+        "defaultValue": "/Shared/SQL132"
+      }
+    },
+    "activities": [
+      {
+        "name": "Run_SQL132",
+        "type": "DatabricksNotebook",
+        "dependsOn": [],
+        "policy": {
+          "timeout": "0.00:30:00",
+          "retry": 0
+        },
+        "linkedServiceName": {
+          "referenceName": "LS_Databricks",
+          "type": "LinkedServiceReference"
+        },
+        "typeProperties": {
+          "notebookPath": {
+            "value": "@pipeline().parameters.notebookPath",
+            "type": "Expression"
+          }
+        }
+      }
+    ]
+  }
+}

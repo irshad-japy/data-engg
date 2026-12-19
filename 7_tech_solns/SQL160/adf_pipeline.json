@@ -1,0 +1,33 @@
+{
+  "name": "PL_SQL160",
+  "properties": {
+    "description": "Subtract the previous amount from the current amount. A negative change indicates a drop.",
+    "parameters": {
+      "notebookPath": {
+        "type": "String",
+        "defaultValue": "/Shared/SQL160"
+      }
+    },
+    "activities": [
+      {
+        "name": "Run_SQL160",
+        "type": "DatabricksNotebook",
+        "dependsOn": [],
+        "policy": {
+          "timeout": "0.00:30:00",
+          "retry": 0
+        },
+        "linkedServiceName": {
+          "referenceName": "LS_Databricks",
+          "type": "LinkedServiceReference"
+        },
+        "typeProperties": {
+          "notebookPath": {
+            "value": "@pipeline().parameters.notebookPath",
+            "type": "Expression"
+          }
+        }
+      }
+    ]
+  }
+}
