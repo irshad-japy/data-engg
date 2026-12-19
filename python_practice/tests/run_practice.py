@@ -6,18 +6,18 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
-parser.add_argument('problem', nargs='?', default='all', help='all, 1–75, or PY001–PY075')
+parser.add_argument('problem', nargs='?', default='all', help='all, 1–76, or PY001–PY076')
 parser.add_argument("--method", choices=["all", "1", "2", "3", "4", "5", "6"], help="Select a solution method for one exercise")
 args = parser.parse_args()
 if args.problem.lower() == 'all':
-    ids = range(1, 76)
+    ids = range(1, 77)
 else:
     try:
         number = int(args.problem.lower().removeprefix('py'))
-        if not 1 <= number <= 75:
+        if not 1 <= number <= 76:
             raise ValueError
     except ValueError:
-        parser.error('Choose all or an exercise number between 1 and 75.')
+        parser.error('Choose all or an exercise number between 1 and 76.')
     ids = [number]
 if args.method is not None and len(ids) != 1:
     parser.error("--method requires a single exercise")

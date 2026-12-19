@@ -1,4 +1,4 @@
-# Python Interview Practice — 75 hands-on problems
+# Python Interview Practice — 76 hands-on problems
 
 No Azure services, Spark, Docker or paid resources are required. Every exercise uses standard-library Python and self-contained sample input. Start with [PYTHON_INDEX.md](PYTHON_INDEX.md), select an exercise, read its fictional past-tense story, predict the output, run it and compare the displayed stages.
 
@@ -29,6 +29,7 @@ Direct execution: `uv run solutions/py069.py`. Every script prints input, interm
 - Days 11–12: PY051–PY060 — lists, tuples, sets
 - Days 13–14: PY061–PY070 — dictionaries and functional tools
 - Day 15: PY071–PY075 — collections and nested records
+- Day 16: PY076 — string transformation review
 
 ## Validation
-See `reports/VALIDATION.md` and `reports/python_validation.log`. Local tests were executed with Python 3.13.5 because 3.12 was unavailable here; the target environment is 3.12 and the code uses compatible language features. The exercises themselves need no additional packages; root setup also installs the existing Spark dependencies. These are teaching examples, not production-ready libraries.
+See `reports/VALIDATION.md` and `reports/python_validation.log`. The current 76-exercise suite passed with Python 3.12.3 through the shared `uv` environment. The exercises themselves need no additional packages; root setup also installs the existing Spark dependencies. These are teaching examples, not production-ready libraries.

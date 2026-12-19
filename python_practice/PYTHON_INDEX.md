@@ -1,6 +1,6 @@
-# Python practice — 75 problems
+# Python practice — 76 problems
 
-Local, standard-library exercises. IDs PY001–PY050 are general Python; PY051–PY075 focus on collections and functional transformations.
+Local, standard-library exercises. IDs PY001–PY050 are general Python; PY051–PY075 focus on collections and functional transformations; PY076 adds another string transformation exercise.
 
 | ID | Exercise | Solution | Methods |
 |---|---|---|---:|
@@ -79,3 +79,4 @@ Local, standard-library exercises. IDs PY001–PY050 are general Python; PY051�
 | PY073 | [Zip and enumerate collections](guides/PY073.md) | [Python](solutions/py073.py) | 2 |
 | PY074 | [Sort nested dictionaries](guides/PY074.md) | [Python](solutions/py074.py) | 2 |
 | PY075 | [Nested dictionary safe access](guides/PY075.md) | [Python](solutions/py075.py) | 2 |
+| PY076 | [Reverse characters in each word](guides/PY076.md) | [Python](solutions/py076.py) | 3 |

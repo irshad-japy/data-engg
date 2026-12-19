@@ -1,0 +1,22 @@
+# Progress
+
+## Current status
+
+- The practice collection includes `PY001` through `PY076`.
+- Full validation passes all 76 exercises under Python 3.12.3.
+- Memory Bank core files were created because the repository did not contain them.
+
+## Completed milestone
+
+- Method 1 uses the supplied `reverse_string_list()` nested-loop helper, joins its list, and returns the expected string.
+- Method 2 uses the supplied list comprehension and returns a list.
+- Method 3 uses the supplied generator expression with `join()` and returns a string.
+- Added a detailed guide with complexity, examples, run commands, and edge cases.
+- Updated the index, README count/schedule, runner range, and validation report.
+- All three revised PY076 methods pass together and independently; Ruff and function edge assertions also pass.
+- All four Python blocks in the PY076 guide execute successfully, including the three named method examples.
+- Replaced the PY076 sample everywhere with `"Python is fun"`; method 2 produces `["nohtyP", "si", "nuf"]`, and methods 1 and 3 produce `"nohtyP si nuf"`.
+
+## Known issues
+
+- No known issue was introduced by PY076.
