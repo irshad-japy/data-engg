@@ -1,8 +1,0 @@
-flowchart TD
-    S1["sales"]
-    S1 --> S2["substr(day, 1, 7)"]
-    S2 --> S3["Group by month"]
-    S3 --> S4["SUM(amount)"]
-    S4 --> S5["month, total"]
-    classDef default fill:#e4f3ff,stroke:#92bddc,color:#004f87,rx:14,ry:14
-    style S5 fill:#def6ed,stroke:#74bda5,color:#105849

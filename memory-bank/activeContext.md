@@ -2,7 +2,7 @@
 
 ## Current focus
 
-`PY076` is complete with three user-supplied approaches: nested loops followed by `join()`, a list comprehension returning a list, and a generator expression with `join()` returning a string.
+Cleanup of generated SQL flow artifacts is complete for `7_tech_solns/SQL114` through `SQL175`.
 
 ## Architecture summary
 
@@ -10,9 +10,9 @@ The practice collection pairs numbered Markdown guides with standalone solution 
 
 ## Next three tasks
 
-1. Review or add the next requested practice problem.
+1. Handle the next requested repository maintenance or practice problem.
 2. Keep exercise counts and ranges synchronized when adding another problem.
-3. Re-run the full isolated-process suite after future solution changes.
+3. Re-run the relevant validation suite after future source changes.
 
 ## Active considerations
 
@@ -23,6 +23,8 @@ The practice collection pairs numbered Markdown guides with standalone solution 
 
 ## Recent changes
 
+- Deleted `execution-flow.png` and `flow.mmd` from every directory in the inclusive range `7_tech_solns/SQL114` through `SQL175` (124 files total).
+- Verified that none of those two filenames remain in the requested directory range.
 - Added `guides/PY076.md` and `solutions/py076.py`.
 - Extended the index, README, and validation runner through PY076.
 - Confirmed 76/76 exercises pass with Python 3.12.3 in the shared `uv` environment.

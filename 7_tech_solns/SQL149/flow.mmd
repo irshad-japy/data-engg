@@ -1,9 +1,0 @@
-flowchart TD
-    S1["employees"]
-    S1 --> S2["salary IS NULL"]
-    S2 --> S3["GROUP BY id"]
-    S3 --> S4["HAVING COUNT(*) > 1"]
-    S4 --> S5["UNION ALL"]
-    S5 --> S6["check_name, failures"]
-    classDef default fill:#e4f3ff,stroke:#92bddc,color:#004f87,rx:14,ry:14
-    style S6 fill:#def6ed,stroke:#74bda5,color:#105849
