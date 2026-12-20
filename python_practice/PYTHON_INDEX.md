@@ -39,7 +39,7 @@ Local, standard-library exercises. IDs PY001â€“PY050 are general Python; PY051â€
 | PY033 | [Default and keyword arguments](guides/PY033.md) | [Python](solutions/py033.py) | 2 |
 | PY034 | [Variable arguments](guides/PY034.md) | [Python](solutions/py034.py) | 2 |
 | PY035 | [Closure](guides/PY035.md) | [Python](solutions/py035.py) | 2 |
-| PY036 | [Decorator](guides/PY036.md) | [Python](solutions/py036.py) | 2 |
+| PY036 | [Timing decorator](guides/PY036.md) | [Python](solutions/py036.py) | 1 |
 | PY037 | [Generator batches](guides/PY037.md) | [Python](solutions/py037.py) | 2 |
 | PY038 | [Iterator protocol](guides/PY038.md) | [Python](solutions/py038.py) | 2 |
 | PY039 | [Safe division](guides/PY039.md) | [Python](solutions/py039.py) | 2 |

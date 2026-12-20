@@ -1,49 +1,53 @@
-"""PY036 — Decorator."""
+"""PY036 — Timing decorator."""
+
 import argparse
+import functools
+import time
+from collections.abc import Callable
+from typing import Any
 
 
-def method_1():
-    data = "order"
-    print("Input:", repr(data))
-    def uppercase(fn):
-        def wrapped(value): return fn(value).upper()
-        return wrapped
-    @uppercase
-    def label(value):
-        return value
-    result = label(data)
-    print("Stage 3:", 'result', repr(result))
+def timeit(func: Callable[..., Any]) -> Callable[..., Any]:
+    """Time a function call, print its runtime in seconds, and return its result."""
 
-    EXPECTED = 'ORDER'
-    assert result == EXPECTED, (result, EXPECTED)
-    print("Final:", repr(result))
+    @functools.wraps(func)
+    def timer(*args: Any, **kwargs: Any) -> Any:
+        start = time.time()
+        result = func(*args, **kwargs)
+        end = time.time()
+        duration = round(end - start, 4)
+        print(f"{func.__name__} took {duration} seconds")
+        return result
+
+    return timer
 
 
-def method_2():
-    data = 'order'
-    print("Input:", repr(data))
-    from functools import wraps
-    def uppercase(fn):
-        @wraps(fn)
-        def wrapped(value):
-            return fn(value).upper()
-        return wrapped
-    @uppercase
-    def label(value): return value
-    result = label(data)
-    print("Stage 1:", 'result', repr(result))
-    EXPECTED = 'ORDER'
-    assert result == EXPECTED, (result, EXPECTED)
+def method_1() -> None:
+    limit = 10_000
+    print("Input:", repr(limit))
+
+    @timeit
+    def sum_numbers(stop: int) -> int:
+        """Return the sum of the integers below stop."""
+        return sum(range(stop))
+
+    result = sum_numbers(limit)
+    metadata_preserved = sum_numbers.__name__ == "sum_numbers"
+    print("Stage 1:", "result", repr(result))
+    print("Stage 2:", "metadata_preserved", repr(metadata_preserved))
+
+    expected = 49_995_000
+    assert result == expected, (result, expected)
+    assert metadata_preserved
     print("Final:", repr(result))
 
 
 METHODS = {
-    '1': ('Decorator syntax', method_1),
-    '2': ('Decorator with functools.wraps', method_2),
+    "1": ("Timing decorator with functools.wraps", method_1),
 }
 
 
-def main():
+def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--method", choices=["all", *METHODS], default="all")
     args = parser.parse_args()
