@@ -5,11 +5,14 @@
 - The practice collection includes `PY001` through `PY076`.
 - Full validation passes all 76 exercises under Python 3.12.3.
 - Memory Bank core files were created because the repository did not contain them.
+- `7_tech_solns/INDEX.md` lists all 75 SQL lessons in a centered four-column table without the former `Audience download` column or ZIP links.
 - SQL solution directories `SQL101` through `SQL175` no longer contain `title.txt`, `description.txt`, `hashtags.txt`, or `thumbnail.jpg`.
 - SQL solution directories `SQL114` through `SQL175` no longer contain `execution-flow.png` or `flow.mmd`.
 
 ## Completed milestone
 
+- Improved browser rendering of the SQL index by center-aligning every table column with portable Markdown syntax.
+- Removed the SQL index's audience-download column and 75 ZIP links; verified all 75 lesson rows remain.
 - Removed 300 publishing metadata files (`title.txt`, `description.txt`, `hashtags.txt`, and `thumbnail.jpg`) from the 75 requested SQL solution directories and verified zero remain.
 - Removed 124 generated flow artifacts (`execution-flow.png` and `flow.mmd`) from the 62 requested SQL solution directories and verified zero remain.
 - Method 1 uses the supplied `reverse_string_list()` nested-loop helper, joins its list, and returns the expected string.

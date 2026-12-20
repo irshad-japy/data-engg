@@ -2,7 +2,7 @@
 
 ## Current focus
 
-Cleanup of SQL publishing metadata is complete for `7_tech_solns/SQL101` through `SQL175`.
+SQL index cleanup and browser presentation improvements are complete for `7_tech_solns/SQL101` through `SQL175`.
 
 ## Architecture summary
 
@@ -23,6 +23,8 @@ The practice collection pairs numbered Markdown guides with standalone solution 
 
 ## Recent changes
 
+- Center-aligned all four columns in `7_tech_solns/INDEX.md` using standard Markdown table alignment so lesson links, problem names, method counts, and ADF values render consistently in browser viewers.
+- Removed the `Audience download` column and all 75 ZIP links from `7_tech_solns/INDEX.md` while preserving all lesson rows and the four remaining columns.
 - Deleted `title.txt`, `description.txt`, `hashtags.txt`, and `thumbnail.jpg` from every directory in the inclusive range `7_tech_solns/SQL101` through `SQL175` (300 files total).
 - Verified that all 75 requested SQL directories remain and none of the four filenames remain in the requested range.
 - Deleted `execution-flow.png` and `flow.mmd` from every directory in the inclusive range `7_tech_solns/SQL114` through `SQL175` (124 files total).
