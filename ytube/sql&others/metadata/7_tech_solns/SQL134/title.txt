@@ -1,0 +1,1 @@
+Latest Row with MAX and JOIN | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #134

@@ -1,0 +1,1 @@
+2nd Highest Salary in 3 Ways | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #130

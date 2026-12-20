@@ -1,0 +1,20 @@
+Identify keys that appear in both datasets. See how INTERSECT returns IDs 1 and 2 once each even when the incoming data repeats them.
+
+Follow the 4 steps in SQL126 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Use INTERSECT to find shared IDs.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 126 all
+
+Lesson guide: 7_tech_solns/SQL126/README.md
+Optional cloud setup: 7_tech_solns/SQL126/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL126

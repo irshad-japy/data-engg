@@ -1,0 +1,1 @@
+SCD Type 2 History | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #148

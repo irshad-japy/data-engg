@@ -1,0 +1,20 @@
+Look ahead one purchase within each customer’s history. Check why the final order for each customer has a NULL next amount.
+
+Follow the 6 steps in SQL159 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Partition orders by customer.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 159 all
+
+Lesson guide: 7_tech_solns/SQL159/README.md
+Optional cloud setup: 7_tech_solns/SQL159/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL159

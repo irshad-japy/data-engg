@@ -1,0 +1,1426 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SQL practice • Video library</title><style>*{box-sizing:border-box}body{margin:4vw;background:#071126;color:#f1f5fd;font:16px system-ui}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:22px;align-items:start}article{background:#142443;border-radius:14px;overflow:hidden}section{padding:18px}img{width:100%;display:block}input,button{font:inherit;padding:9px 13px;border-radius:7px;border:0}button{background:#84e8ef;color:#092336;cursor:pointer;font-size:13px;margin-bottom:5px}input{margin-bottom:26px;width:min(100%,550px)}summary{cursor:pointer;margin-top:15px;color:#c4dbff}pre{white-space:pre-wrap;font:15px/1.5 system-ui;overflow-wrap:anywhere}h2{font-size:19px;margin:0 0 15px}p{color:#bdd0ef}</style><h1>Seven technologies · SQL101–SQL175</h1><p>Descriptions already include hashtags. Select a thumbnail to open the full image. The practice commands in the descriptions assume viewers have the data-engg project.</p><input placeholder="Search by lesson number or topic" oninput="document.querySelectorAll('article').forEach(a=>a.hidden=!a.textContent.toLowerCase().includes(this.value.toLowerCase()))"><main><article><a href="7_tech_solns/SQL101/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL101/thumbnail.jpg" alt="SQL101"></a><section><h2>Filter Salaries with WHERE | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #101</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL101</small><details><summary>View description</summary><pre>Who earns at least 80? See why changing &gt;= to &gt; removes both Ben and Cara from the result.
+
+Follow the 4 steps in SQL101 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Keep salaries of 80 or more.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook. The guide also includes a visual Mapping Data Flow walkthrough.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 101 all
+
+Lesson guide: 7_tech_solns/SQL101/README.md
+Optional cloud setup: 7_tech_solns/SQL101/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL101</pre></details></section></article><article><a href="7_tech_solns/SQL102/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL102/thumbnail.jpg" alt="SQL102"></a><section><h2>DISTINCT Departments | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #102</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL102</small><details><summary>View description</summary><pre>Turn six employee rows into two department codes. Find out why DISTINCT alone can still leave a NULL in the list.
+
+Follow the 4 steps in SQL102 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Exclude missing department codes.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook. The guide also includes a visual Mapping Data Flow walkthrough.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 102 all
+
+Lesson guide: 7_tech_solns/SQL102/README.md
+Optional cloud setup: 7_tech_solns/SQL102/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL102</pre></details></section></article><article><a href="7_tech_solns/SQL103/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL103/thumbnail.jpg" alt="SQL103"></a><section><h2>Top 2 with ORDER BY + LIMIT | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #103</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL103</small><details><summary>View description</summary><pre>Ben and Cara earn the same salary. Use a second sort key to decide who gets the last spot when you only want two employees.
+
+Follow the 6 steps in SQL103 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Exclude missing salaries.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 103 all
+
+Lesson guide: 7_tech_solns/SQL103/README.md
+Optional cloud setup: 7_tech_solns/SQL103/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL103</pre></details></section></article><article><a href="7_tech_solns/SQL104/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL104/thumbnail.jpg" alt="SQL104"></a><section><h2>BETWEEN Salary Ranges | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #104</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL104</small><details><summary>View description</summary><pre>Does BETWEEN include 60 and 80? Test both endpoints with real rows and compare the result with two explicit comparisons.
+
+Follow the 4 steps in SQL104 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Keep salaries from 60 through 80.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook. The guide also includes a visual Mapping Data Flow walkthrough.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 104 all
+
+Lesson guide: 7_tech_solns/SQL104/README.md
+Optional cloud setup: 7_tech_solns/SQL104/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL104</pre></details></section></article><article><a href="7_tech_solns/SQL105/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL105/thumbnail.jpg" alt="SQL105"></a><section><h2>Match Several Values with IN | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #105</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL105</small><details><summary>View description</summary><pre>Select employees from IT and HR with one condition. Compare IN with OR and check what happens to a missing department.
+
+Follow the 4 steps in SQL105 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Use IN to match IT or HR.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 105 all
+
+Lesson guide: 7_tech_solns/SQL105/README.md
+Optional cloud setup: 7_tech_solns/SQL105/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL105</pre></details></section></article><article><a href="7_tech_solns/SQL106/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL106/thumbnail.jpg" alt="SQL106"></a><section><h2>LIKE Pattern Matching | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #106</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL106</small><details><summary>View description</summary><pre>Find Ana with a simple text pattern. See what the percent sign matches and how to express the same test with a substring.
+
+Follow the 4 steps in SQL106 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Match names starting with A.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 106 all
+
+Lesson guide: 7_tech_solns/SQL106/README.md
+Optional cloud setup: 7_tech_solns/SQL106/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL106</pre></details></section></article><article><a href="7_tech_solns/SQL107/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL107/thumbnail.jpg" alt="SQL107"></a><section><h2>Find NULLs with IS NULL | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #107</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL107</small><details><summary>View description</summary><pre>One employee has no department code. Learn how IS NULL finds Fox and why comparing a column to NULL with an equals sign misses the row.
+
+Follow the 4 steps in SQL107 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Check the department with IS NULL.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook. The guide also includes a visual Mapping Data Flow walkthrough.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 107 all
+
+Lesson guide: 7_tech_solns/SQL107/README.md
+Optional cloud setup: 7_tech_solns/SQL107/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL107</pre></details></section></article><article><a href="7_tech_solns/SQL108/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL108/thumbnail.jpg" alt="SQL108"></a><section><h2>COALESCE Missing Salaries | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #108</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL108</small><details><summary>View description</summary><pre>Show a zero for Fox’s missing salary while preserving the original value. Compare COALESCE and CASE in a reporting query.
+
+Follow the 4 steps in SQL108 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Use COALESCE to choose salary or zero.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook. The guide also includes a visual Mapping Data Flow walkthrough.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 108 all
+
+Lesson guide: 7_tech_solns/SQL108/README.md
+Optional cloud setup: 7_tech_solns/SQL108/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL108</pre></details></section></article><article><a href="7_tech_solns/SQL109/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL109/thumbnail.jpg" alt="SQL109"></a><section><h2>CASE WHEN Salary Bands | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #109</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL109</small><details><summary>View description</summary><pre>Turn salaries into High, Standard and Unknown labels. Put the missing-value check first so Fox gets the right label.
+
+Follow the 5 steps in SQL109 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Label missing pay as Unknown.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 109 all
+
+Lesson guide: 7_tech_solns/SQL109/README.md
+Optional cloud setup: 7_tech_solns/SQL109/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL109</pre></details></section></article><article><a href="7_tech_solns/SQL110/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL110/thumbnail.jpg" alt="SQL110"></a><section><h2>COUNT(*) vs COUNT(column) | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #110</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL110</small><details><summary>View description</summary><pre>The employee table has six rows, but only five salaries. Run both counts side by side and see exactly which value is skipped.
+
+Follow the 4 steps in SQL110 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Count all rows with COUNT(*).
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 110 all
+
+Lesson guide: 7_tech_solns/SQL110/README.md
+Optional cloud setup: 7_tech_solns/SQL110/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL110</pre></details></section></article><article><a href="7_tech_solns/SQL111/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL111/thumbnail.jpg" alt="SQL111"></a><section><h2>SUM Total Revenue | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #111</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL111</small><details><summary>View description</summary><pre>Follow five order amounts into one revenue figure. Add them by hand and check why SUM returns 340.
+
+Follow the 4 steps in SQL111 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Take the amount from each order.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook. The guide also includes a visual Mapping Data Flow walkthrough.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 111 all
+
+Lesson guide: 7_tech_solns/SQL111/README.md
+Optional cloud setup: 7_tech_solns/SQL111/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL111</pre></details></section></article><article><a href="7_tech_solns/SQL112/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL112/thumbnail.jpg" alt="SQL112"></a><section><h2>Average Pay by Department | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #112</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL112</small><details><summary>View description</summary><pre>Calculate separate averages for IT and HR. See which rows enter each group and how missing department codes affect the report.
+
+Follow the 5 steps in SQL112 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Exclude missing department codes.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook. The guide also includes a visual Mapping Data Flow walkthrough.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 112 all
+
+Lesson guide: 7_tech_solns/SQL112/README.md
+Optional cloud setup: 7_tech_solns/SQL112/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL112</pre></details></section></article><article><a href="7_tech_solns/SQL113/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL113/thumbnail.jpg" alt="SQL113"></a><section><h2>MIN and MAX Salaries | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #113</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL113</small><details><summary>View description</summary><pre>Find the salary range in one query. Trace how MIN and MAX return 60 and 120 even though one employee has no recorded pay.
+
+Follow the 4 steps in SQL113 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Find the lowest known pay with MIN.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 113 all
+
+Lesson guide: 7_tech_solns/SQL113/README.md
+Optional cloud setup: 7_tech_solns/SQL113/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL113</pre></details></section></article><article><a href="7_tech_solns/SQL114/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL114/thumbnail.jpg" alt="SQL114"></a><section><h2>WHERE vs HAVING | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #114</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL114</small><details><summary>View description</summary><pre>Which department has at least three employees? Filter missing codes before grouping, then apply the headcount rule to each group.
+
+Follow the 5 steps in SQL114 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Exclude missing department codes.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook. The guide also includes a visual Mapping Data Flow walkthrough.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 114 all
+
+Lesson guide: 7_tech_solns/SQL114/README.md
+Optional cloud setup: 7_tech_solns/SQL114/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL114</pre></details></section></article><article><a href="7_tech_solns/SQL115/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL115/thumbnail.jpg" alt="SQL115"></a><section><h2>GROUP BY Two Columns | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #115</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL115</small><details><summary>View description</summary><pre>Customer A bought P1 twice. Combine those orders into a subtotal of 130 while keeping A’s P2 purchases separate.
+
+Follow the 4 steps in SQL115 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Group by customer and product together.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook. The guide also includes a visual Mapping Data Flow walkthrough.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 115 all
+
+Lesson guide: 7_tech_solns/SQL115/README.md
+Optional cloud setup: 7_tech_solns/SQL115/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL115</pre></details></section></article><article><a href="7_tech_solns/SQL116/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL116/thumbnail.jpg" alt="SQL116"></a><section><h2>INNER JOIN Explained | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #116</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #SQLJoins #SQL116</small><details><summary>View description</summary><pre>Match employee department codes to readable labels. Follow Fox through the join to see why only five people appear.
+
+Follow the 4 steps in SQL116 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Match department codes with INNER JOIN.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook. The guide also includes a visual Mapping Data Flow walkthrough.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 116 all
+
+Lesson guide: 7_tech_solns/SQL116/README.md
+Optional cloud setup: 7_tech_solns/SQL116/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #SQLJoins #SQL116</pre></details></section></article><article><a href="7_tech_solns/SQL117/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL117/thumbnail.jpg" alt="SQL117"></a><section><h2>LEFT JOIN Explained | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #117</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #SQLJoins #SQL117</small><details><summary>View description</summary><pre>Keep all six employees even when a department lookup fails. See why Fox stays in the output with a NULL label.
+
+Follow the 5 steps in SQL117 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Use LEFT JOIN on department code.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook. The guide also includes a visual Mapping Data Flow walkthrough.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 117 all
+
+Lesson guide: 7_tech_solns/SQL117/README.md
+Optional cloud setup: 7_tech_solns/SQL117/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #SQLJoins #SQL117</pre></details></section></article><article><a href="7_tech_solns/SQL118/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL118/thumbnail.jpg" alt="SQL118"></a><section><h2>Find Unmatched Departments | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #118</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #SQLJoins #SQL118</small><details><summary>View description</summary><pre>Start with the department list and use a missing employee ID to spot FIN. Compare the result with NOT EXISTS.
+
+Follow the 4 steps in SQL118 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Left join employees by department code.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 118 all
+
+Lesson guide: 7_tech_solns/SQL118/README.md
+Optional cloud setup: 7_tech_solns/SQL118/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #SQLJoins #SQL118</pre></details></section></article><article><a href="7_tech_solns/SQL119/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL119/thumbnail.jpg" alt="SQL119"></a><section><h2>FULL OUTER JOIN | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #119</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #SQLJoins #SQL119</small><details><summary>View description</summary><pre>Keep Fox without a department and FIN without employees. Combine two join results and learn how the second branch avoids duplicate matches.
+
+Follow the 6 steps in SQL119 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Left join from employees to departments.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 119 all
+
+Lesson guide: 7_tech_solns/SQL119/README.md
+Optional cloud setup: 7_tech_solns/SQL119/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #SQLJoins #SQL119</pre></details></section></article><article><a href="7_tech_solns/SQL120/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL120/thumbnail.jpg" alt="SQL120"></a><section><h2>SELF JOIN for Managers | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #120</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #SQLJoins #SQL120</small><details><summary>View description</summary><pre>Use the employee table twice to match each worker with a manager. See how aliases clarify the roles and a left join preserves top-level managers.
+
+Follow the 5 steps in SQL120 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Match each manager_id to a manager ID.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 120 all
+
+Lesson guide: 7_tech_solns/SQL120/README.md
+Optional cloud setup: 7_tech_solns/SQL120/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #SQLJoins #SQL120</pre></details></section></article><article><a href="7_tech_solns/SQL121/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL121/thumbnail.jpg" alt="SQL121"></a><section><h2>CROSS JOIN All Pairs | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #121</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #SQLJoins #SQL121</small><details><summary>View description</summary><pre>Build every possible customer and product pair. See why taking distinct products first turns three customers and two products into six combinations.
+
+Follow the 5 steps in SQL121 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Select each sold product once.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 121 all
+
+Lesson guide: 7_tech_solns/SQL121/README.md
+Optional cloud setup: 7_tech_solns/SQL121/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #SQLJoins #SQL121</pre></details></section></article><article><a href="7_tech_solns/SQL122/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL122/thumbnail.jpg" alt="SQL122"></a><section><h2>EXISTS to Find Buyers | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #122</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL122</small><details><summary>View description</summary><pre>A customer may place several orders and still belong on the buyer list only once. Use EXISTS to return A and B without multiplying rows.
+
+Follow the 4 steps in SQL122 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Look for a sale with the same customer.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 122 all
+
+Lesson guide: 7_tech_solns/SQL122/README.md
+Optional cloud setup: 7_tech_solns/SQL122/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL122</pre></details></section></article><article><a href="7_tech_solns/SQL123/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL123/thumbnail.jpg" alt="SQL123"></a><section><h2>NOT EXISTS for Nonbuyers | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #123</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL123</small><details><summary>View description</summary><pre>Customer C has no matching sale. Trace the lookup for each customer and compare NOT EXISTS with a left join.
+
+Follow the 4 steps in SQL123 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Check sales for each customer.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 123 all
+
+Lesson guide: 7_tech_solns/SQL123/README.md
+Optional cloud setup: 7_tech_solns/SQL123/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL123</pre></details></section></article><article><a href="7_tech_solns/SQL124/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL124/thumbnail.jpg" alt="SQL124"></a><section><h2>UNION Unique IDs | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #124</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL124</small><details><summary>View description</summary><pre>Combine incoming and target records into one list of four IDs. See how selecting only the ID changes which rows count as duplicates.
+
+Follow the 4 steps in SQL124 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Combine the lists with UNION.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 124 all
+
+Lesson guide: 7_tech_solns/SQL124/README.md
+Optional cloud setup: 7_tech_solns/SQL124/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL124</pre></details></section></article><article><a href="7_tech_solns/SQL125/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL125/thumbnail.jpg" alt="SQL125"></a><section><h2>UNION ALL vs UNION | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #125</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL125</small><details><summary>View description</summary><pre>Why do the same two tables produce eight rows with UNION ALL and four with UNION? Count the repeated IDs to see the difference.
+
+Follow the 4 steps in SQL125 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Combine the lists with UNION ALL.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 125 all
+
+Lesson guide: 7_tech_solns/SQL125/README.md
+Optional cloud setup: 7_tech_solns/SQL125/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL125</pre></details></section></article><article><a href="7_tech_solns/SQL126/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL126/thumbnail.jpg" alt="SQL126"></a><section><h2>INTERSECT Shared IDs | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #126</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL126</small><details><summary>View description</summary><pre>Identify keys that appear in both datasets. See how INTERSECT returns IDs 1 and 2 once each even when the incoming data repeats them.
+
+Follow the 4 steps in SQL126 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Use INTERSECT to find shared IDs.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 126 all
+
+Lesson guide: 7_tech_solns/SQL126/README.md
+Optional cloud setup: 7_tech_solns/SQL126/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL126</pre></details></section></article><article><a href="7_tech_solns/SQL127/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL127/thumbnail.jpg" alt="SQL127"></a><section><h2>EXCEPT New Records | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #127</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL127</small><details><summary>View description</summary><pre>Check incoming IDs against a target table to isolate ID 7. Learn why reversing the order of the two queries changes the answer.
+
+Follow the 4 steps in SQL127 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Use EXCEPT to remove target IDs.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 127 all
+
+Lesson guide: 7_tech_solns/SQL127/README.md
+Optional cloud setup: 7_tech_solns/SQL127/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL127</pre></details></section></article><article><a href="7_tech_solns/SQL128/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL128/thumbnail.jpg" alt="SQL128"></a><section><h2>Above-Average Salaries | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #128</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #SQLInterview #SQL128</small><details><summary>View description</summary><pre>Calculate the company average of 82 and compare it with each salary. See why Ana qualifies while the two employees earning 80 do not.
+
+Follow the 5 steps in SQL128 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Calculate AVG across known salaries.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 128 all
+
+Lesson guide: 7_tech_solns/SQL128/README.md
+Optional cloud setup: 7_tech_solns/SQL128/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #SQLInterview #SQL128</pre></details></section></article><article><a href="7_tech_solns/SQL129/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL129/thumbnail.jpg" alt="SQL129"></a><section><h2>Above Department Average | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #129</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #SQLInterview #SQL129</small><details><summary>View description</summary><pre>Dev earns less than the company average but more than the HR average. Use a correlated subquery to give each person the right benchmark.
+
+Follow the 5 steps in SQL129 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Find coworkers in the same department.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 129 all
+
+Lesson guide: 7_tech_solns/SQL129/README.md
+Optional cloud setup: 7_tech_solns/SQL129/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #SQLInterview #SQL129</pre></details></section></article><article><a href="7_tech_solns/SQL130/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL130/thumbnail.jpg" alt="SQL130"></a><section><h2>2nd Highest Salary in 3 Ways | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #130</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #SQLInterview #SQL130</small><details><summary>View description</summary><pre>Find the second distinct salary when two people earn 80. Compare nested MAX, DENSE_RANK and a scalar subquery with OFFSET.
+
+Follow the 5 steps in SQL130 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Find the maximum salary of 120.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 130 all
+
+Lesson guide: 7_tech_solns/SQL130/README.md
+Optional cloud setup: 7_tech_solns/SQL130/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #SQLInterview #SQL130</pre></details></section></article><article><a href="7_tech_solns/SQL131/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL131/thumbnail.jpg" alt="SQL131"></a><section><h2>3rd Highest Salary in 4 Ways | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #131</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #SQLInterview #SQL131</small><details><summary>View description</summary><pre>Why is the third-highest salary 70 rather than 80? Compare four approaches and see how they treat repeated pay levels.
+
+Follow the 7 steps in SQL131 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Exclude missing salaries.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook. The guide also includes a visual Mapping Data Flow walkthrough.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 131 all
+
+Lesson guide: 7_tech_solns/SQL131/README.md
+Optional cloud setup: 7_tech_solns/SQL131/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #SQLInterview #SQL131</pre></details></section></article><article><a href="7_tech_solns/SQL132/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL132/thumbnail.jpg" alt="SQL132"></a><section><h2>Find Duplicate IDs | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #132</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL132</small><details><summary>View description</summary><pre>IDs 1 and 2 both appear twice, but only one pair is identical. Count rows by key to catch both types of repetition.
+
+Follow the 5 steps in SQL132 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Group records by ID.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook. The guide also includes a visual Mapping Data Flow walkthrough.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 132 all
+
+Lesson guide: 7_tech_solns/SQL132/README.md
+Optional cloud setup: 7_tech_solns/SQL132/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL132</pre></details></section></article><article><a href="7_tech_solns/SQL133/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL133/thumbnail.jpg" alt="SQL133"></a><section><h2>Remove Exact Duplicates | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #133</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL133</small><details><summary>View description</summary><pre>Keep Ana’s salary history while removing Ben’s identical copy. Compare all four columns to see what makes two records exact duplicates.
+
+Follow the 5 steps in SQL133 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Compare ID, name, salary and update date.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook. The guide also includes a visual Mapping Data Flow walkthrough.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 133 all
+
+Lesson guide: 7_tech_solns/SQL133/README.md
+Optional cloud setup: 7_tech_solns/SQL133/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL133</pre></details></section></article><article><a href="7_tech_solns/SQL134/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL134/thumbnail.jpg" alt="SQL134"></a><section><h2>Latest Row with MAX and JOIN | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #134</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL134</small><details><summary>View description</summary><pre>Find the newest date for each ID, then join back to retrieve the matching details. See why identical copies can survive the join.
+
+Follow the 6 steps in SQL134 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Group by ID and find MAX update date.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 134 all
+
+Lesson guide: 7_tech_solns/SQL134/README.md
+Optional cloud setup: 7_tech_solns/SQL134/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL134</pre></details></section></article><article><a href="7_tech_solns/SQL135/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL135/thumbnail.jpg" alt="SQL135"></a><section><h2>CTE for Customer Totals | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #135</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL135</small><details><summary>View description</summary><pre>No single order exceeds 150, yet two customers spend more than 150 in total. Build a named result with WITH and filter the totals.
+
+Follow the 6 steps in SQL135 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Group orders by customer.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook. The guide also includes a visual Mapping Data Flow walkthrough.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 135 all
+
+Lesson guide: 7_tech_solns/SQL135/README.md
+Optional cloud setup: 7_tech_solns/SQL135/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL135</pre></details></section></article><article><a href="7_tech_solns/SQL136/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL136/thumbnail.jpg" alt="SQL136"></a><section><h2>Monthly Revenue | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #136</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL136</small><details><summary>View description</summary><pre>Turn order dates into year-month groups and check the January and February totals of 250 and 90. Learn why the year belongs in the grouping key.
+
+Follow the 5 steps in SQL136 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Take the first seven date characters.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 136 all
+
+Lesson guide: 7_tech_solns/SQL136/README.md
+Optional cloud setup: 7_tech_solns/SQL136/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL136</pre></details></section></article><article><a href="7_tech_solns/SQL137/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL137/thumbnail.jpg" alt="SQL137"></a><section><h2>Filter a Month of Orders | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #137</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL137</small><details><summary>View description</summary><pre>Include January 1 and stop before February 1. Use the first order in February to test the upper boundary of the date filter.
+
+Follow the 5 steps in SQL137 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Include dates from January 1, 2026.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 137 all
+
+Lesson guide: 7_tech_solns/SQL137/README.md
+Optional cloud setup: 7_tech_solns/SQL137/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL137</pre></details></section></article><article><a href="7_tech_solns/SQL138/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL138/thumbnail.jpg" alt="SQL138"></a><section><h2>Days Between Dates | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #138</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL138</small><details><summary>View description</summary><pre>Convert dates with julianday and measure the gap from January 1. Check why January 5 is four elapsed days from the starting date.
+
+Follow the 5 steps in SQL138 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Convert both dates with julianday.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 138 all
+
+Lesson guide: 7_tech_solns/SQL138/README.md
+Optional cloud setup: 7_tech_solns/SQL138/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL138</pre></details></section></article><article><a href="7_tech_solns/SQL139/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL139/thumbnail.jpg" alt="SQL139"></a><section><h2>TRIM and UPPER | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #139</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL139</small><details><summary>View description</summary><pre>Add spaces around a sample name, remove them with TRIM and standardize the letters with UPPER. Compare the text at each stage.
+
+Follow the 5 steps in SQL139 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Add sample spaces on both sides.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 139 all
+
+Lesson guide: 7_tech_solns/SQL139/README.md
+Optional cloud setup: 7_tech_solns/SQL139/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL139</pre></details></section></article><article><a href="7_tech_solns/SQL140/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL140/thumbnail.jpg" alt="SQL140"></a><section><h2>Rows to Columns with CASE | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #140</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL140</small><details><summary>View description</summary><pre>Build P1 and P2 sales columns for each customer. Follow A’s two P1 orders through CASE and SUM to reach 130.
+
+Follow the 6 steps in SQL140 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Group orders by customer.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 140 all
+
+Lesson guide: 7_tech_solns/SQL140/README.md
+Optional cloud setup: 7_tech_solns/SQL140/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL140</pre></details></section></article><article><a href="7_tech_solns/SQL141/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL141/thumbnail.jpg" alt="SQL141"></a><section><h2>Percentage of Total Sales | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #141</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL141</small><details><summary>View description</summary><pre>How does 220 in sales become 64.71% of revenue? Follow all six stages, from the five source orders to the final product percentages.
+
+Follow the 6 steps in SQL141 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Sum all revenue to get 340.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 141 all
+
+Lesson guide: 7_tech_solns/SQL141/README.md
+Optional cloud setup: 7_tech_solns/SQL141/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL141</pre></details></section></article><article><a href="7_tech_solns/SQL142/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL142/thumbnail.jpg" alt="SQL142"></a><section><h2>Safe Division with NULLIF | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #142</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL142</small><details><summary>View description</summary><pre>Finance has zero employees. Follow the denominator from COUNT to NULLIF and see why an undefined metric should stay NULL.
+
+Follow the 6 steps in SQL142 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Keep only FIN employees.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 142 all
+
+Lesson guide: 7_tech_solns/SQL142/README.md
+Optional cloud setup: 7_tech_solns/SQL142/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL142</pre></details></section></article><article><a href="7_tech_solns/SQL143/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL143/thumbnail.jpg" alt="SQL143"></a><section><h2>Count Zero Orders | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #143</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL143</small><details><summary>View description</summary><pre>Customer C has no sales but still needs a report row. Compare COUNT(*) with COUNT(s.id) after a LEFT JOIN to see which one returns zero.
+
+Follow the 5 steps in SQL143 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Left join sales by customer.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 143 all
+
+Lesson guide: 7_tech_solns/SQL143/README.md
+Optional cloud setup: 7_tech_solns/SQL143/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL143</pre></details></section></article><article><a href="7_tech_solns/SQL144/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL144/thumbnail.jpg" alt="SQL144"></a><section><h2>Date Watermark Loads | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #144</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #DataEngineering #SQL144</small><details><summary>View description</summary><pre>Choose records after January 1 through January 3. Learn which endpoint to include so that consecutive batches avoid copying the same boundary twice.
+
+Follow the 5 steps in SQL144 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Exclude updates on or before January 1, 2026.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 144 all
+
+Lesson guide: 7_tech_solns/SQL144/README.md
+Optional cloud setup: 7_tech_solns/SQL144/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #DataEngineering #SQL144</pre></details></section></article><article><a href="7_tech_solns/SQL145/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL145/thumbnail.jpg" alt="SQL145"></a><section><h2>ID Watermark Loads | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #145</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #DataEngineering #SQL145</small><details><summary>View description</summary><pre>Pick up orders 4 and 5 after the last completed ID. See why this pattern works for new rows and can miss changes to older records.
+
+Follow the 4 steps in SQL145 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Use 3 as the last processed ID.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook. The guide also includes a visual Mapping Data Flow walkthrough.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 145 all
+
+Lesson guide: 7_tech_solns/SQL145/README.md
+Optional cloud setup: 7_tech_solns/SQL145/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #DataEngineering #SQL145</pre></details></section></article><article><a href="7_tech_solns/SQL146/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL146/thumbnail.jpg" alt="SQL146"></a><section><h2>Detect Changed Records | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #146</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #DataEngineering #SQL146</small><details><summary>View description</summary><pre>Compare each latest incoming salary with the target. Isolate Ana’s change from 100 to 120 while separating unchanged and new employees.
+
+Follow the 6 steps in SQL146 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Find the latest update for each ID.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 146 all
+
+Lesson guide: 7_tech_solns/SQL146/README.md
+Optional cloud setup: 7_tech_solns/SQL146/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #DataEngineering #SQL146</pre></details></section></article><article><a href="7_tech_solns/SQL147/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL147/thumbnail.jpg" alt="SQL147"></a><section><h2>SCD Type 1 Preview | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #147</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #DataEngineering #SQL147</small><details><summary>View description</summary><pre>Preview the updated table before writing anything. Follow Ana’s replacement, Gia’s new row and Hal’s unchanged record into one current view.
+
+Follow the 6 steps in SQL147 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Find the latest update for each ID.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 147 all
+
+Lesson guide: 7_tech_solns/SQL147/README.md
+Optional cloud setup: 7_tech_solns/SQL147/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #DataEngineering #SQL147</pre></details></section></article><article><a href="7_tech_solns/SQL148/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL148/thumbnail.jpg" alt="SQL148"></a><section><h2>SCD Type 2 History | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #148</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL148</small><details><summary>View description</summary><pre>Build a salary history for Ana. Use the following update date to close the older version and leave the latest version open.
+
+Follow the 7 steps in SQL148 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Remove exact duplicates.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 148 all
+
+Lesson guide: 7_tech_solns/SQL148/README.md
+Optional cloud setup: 7_tech_solns/SQL148/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL148</pre></details></section></article><article><a href="7_tech_solns/SQL149/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL149/thumbnail.jpg" alt="SQL149"></a><section><h2>Data Quality Checks | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #149</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #DataEngineering #SQL149</small><details><summary>View description</summary><pre>Build one report for missing salaries and duplicate IDs. Learn why two repeated keys count as two failures even when the row contents differ.
+
+Follow the 6 steps in SQL149 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Count missing salaries.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 149 all
+
+Lesson guide: 7_tech_solns/SQL149/README.md
+Optional cloud setup: 7_tech_solns/SQL149/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #DataEngineering #SQL149</pre></details></section></article><article><a href="7_tech_solns/SQL150/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL150/thumbnail.jpg" alt="SQL150"></a><section><h2>Revenue Reconciliation | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #150</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #DataEngineering #SQL150</small><details><summary>View description</summary><pre>Compare raw sales of 340 with the sum of two customer totals. Interpret the zero difference and consider what a total alone cannot prove.
+
+Follow the 7 steps in SQL150 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Group by customer and sum amounts.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 150 all
+
+Lesson guide: 7_tech_solns/SQL150/README.md
+Optional cloud setup: 7_tech_solns/SQL150/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #DataEngineering #SQL150</pre></details></section></article><article><a href="7_tech_solns/SQL151/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL151/thumbnail.jpg" alt="SQL151"></a><section><h2>ROW_NUMBER Explained | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #151</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL151</small><details><summary>View description</summary><pre>Give five paid employees unique positions. See how employee ID resolves a salary tie between Ben and Cara.
+
+Follow the 5 steps in SQL151 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Exclude missing salaries.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 151 all
+
+Lesson guide: 7_tech_solns/SQL151/README.md
+Optional cloud setup: 7_tech_solns/SQL151/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL151</pre></details></section></article><article><a href="7_tech_solns/SQL152/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL152/thumbnail.jpg" alt="SQL152"></a><section><h2>Top Earner per Department | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #152</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL152</small><details><summary>View description</summary><pre>Restart ROW_NUMBER for each department and keep position one. Check how Dev and Ana become the two departmental winners.
+
+Follow the 7 steps in SQL152 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Partition employees by department.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 152 all
+
+Lesson guide: 7_tech_solns/SQL152/README.md
+Optional cloud setup: 7_tech_solns/SQL152/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL152</pre></details></section></article><article><a href="7_tech_solns/SQL153/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL153/thumbnail.jpg" alt="SQL153"></a><section><h2>RANK with Ties | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #153</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL153</small><details><summary>View description</summary><pre>Ben and Cara share second place. Count the people ahead of Dev to understand why his position is fourth.
+
+Follow the 5 steps in SQL153 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Order salaries from highest to lowest.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook. The guide also includes a visual Mapping Data Flow walkthrough.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 153 all
+
+Lesson guide: 7_tech_solns/SQL153/README.md
+Optional cloud setup: 7_tech_solns/SQL153/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL153</pre></details></section></article><article><a href="7_tech_solns/SQL154/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL154/thumbnail.jpg" alt="SQL154"></a><section><h2>DENSE_RANK Explained | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #154</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL154</small><details><summary>View description</summary><pre>Count different salary levels even when several people have identical pay. See why the salary below two tied employees gets rank three.
+
+Follow the 5 steps in SQL154 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Order salaries from highest to lowest.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook. The guide also includes a visual Mapping Data Flow walkthrough.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 154 all
+
+Lesson guide: 7_tech_solns/SQL154/README.md
+Optional cloud setup: 7_tech_solns/SQL154/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL154</pre></details></section></article><article><a href="7_tech_solns/SQL155/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL155/thumbnail.jpg" alt="SQL155"></a><section><h2>Compare 3 Ranking Functions | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #155</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL155</small><details><summary>View description</summary><pre>Compare three ranking columns on the same five employees. Use Cara and Dev to spot where unique positions, shared ranks and dense ranks differ.
+
+Follow the 6 steps in SQL155 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Sort pay from highest to lowest.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 155 all
+
+Lesson guide: 7_tech_solns/SQL155/README.md
+Optional cloud setup: 7_tech_solns/SQL155/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL155</pre></details></section></article><article><a href="7_tech_solns/SQL156/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL156/thumbnail.jpg" alt="SQL156"></a><section><h2>Top 2 Salaries per Team | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #156</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL156</small><details><summary>View description</summary><pre>How can two salary levels return three IT employees? Partition by department and apply DENSE_RANK before filtering the results.
+
+Follow the 7 steps in SQL156 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Partition by department.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 156 all
+
+Lesson guide: 7_tech_solns/SQL156/README.md
+Optional cloud setup: 7_tech_solns/SQL156/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL156</pre></details></section></article><article><a href="7_tech_solns/SQL157/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL157/thumbnail.jpg" alt="SQL157"></a><section><h2>Nth Highest Salary with Ties | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #157</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL157</small><details><summary>View description</summary><pre>Return everyone at the second pay level, including Ben and Cara. See which rank filter to change when the interviewer asks for another level.
+
+Follow the 7 steps in SQL157 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Exclude employees with NULL salaries.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook. The guide also includes a visual Mapping Data Flow walkthrough.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 157 all
+
+Lesson guide: 7_tech_solns/SQL157/README.md
+Optional cloud setup: 7_tech_solns/SQL157/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL157</pre></details></section></article><article><a href="7_tech_solns/SQL158/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL158/thumbnail.jpg" alt="SQL158"></a><section><h2>LAG for Previous Orders | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #158</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL158</small><details><summary>View description</summary><pre>Place each order beside the amount from the previous purchase. See why the first row for each customer has no previous amount.
+
+Follow the 6 steps in SQL158 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Partition orders by customer.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 158 all
+
+Lesson guide: 7_tech_solns/SQL158/README.md
+Optional cloud setup: 7_tech_solns/SQL158/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL158</pre></details></section></article><article><a href="7_tech_solns/SQL159/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL159/thumbnail.jpg" alt="SQL159"></a><section><h2>LEAD for Next Orders | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #159</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL159</small><details><summary>View description</summary><pre>Look ahead one purchase within each customer’s history. Check why the final order for each customer has a NULL next amount.
+
+Follow the 6 steps in SQL159 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Partition orders by customer.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 159 all
+
+Lesson guide: 7_tech_solns/SQL159/README.md
+Optional cloud setup: 7_tech_solns/SQL159/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL159</pre></details></section></article><article><a href="7_tech_solns/SQL160/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL160/thumbnail.jpg" alt="SQL160"></a><section><h2>Order Changes with LAG | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #160</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL160</small><details><summary>View description</summary><pre>Customer A spends 100 and then 50. Subtract the earlier amount from the later one and learn how to interpret a negative change.
+
+Follow the 6 steps in SQL160 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Group the window by customer.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 160 all
+
+Lesson guide: 7_tech_solns/SQL160/README.md
+Optional cloud setup: 7_tech_solns/SQL160/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL160</pre></details></section></article><article><a href="7_tech_solns/SQL161/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL161/thumbnail.jpg" alt="SQL161"></a><section><h2>Percentage Change with LAG | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #161</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL161</small><details><summary>View description</summary><pre>Trace a drop from 50 to 30 into a 40% decrease. Learn why the previous amount is the denominator and how to handle missing or zero baselines.
+
+Follow the 7 steps in SQL161 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Order each customer’s purchases by day and ID.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 161 all
+
+Lesson guide: 7_tech_solns/SQL161/README.md
+Optional cloud setup: 7_tech_solns/SQL161/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL161</pre></details></section></article><article><a href="7_tech_solns/SQL162/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL162/thumbnail.jpg" alt="SQL162"></a><section><h2>Running Total by Customer | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #162</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL162</small><details><summary>View description</summary><pre>Follow A’s cumulative spending from 100 to 150 to 180. See how the window restarts when the next customer appears.
+
+Follow the 6 steps in SQL162 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Order each customer’s purchases by day and ID.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 162 all
+
+Lesson guide: 7_tech_solns/SQL162/README.md
+Optional cloud setup: 7_tech_solns/SQL162/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL162</pre></details></section></article><article><a href="7_tech_solns/SQL163/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL163/thumbnail.jpg" alt="SQL163"></a><section><h2>3-Row Moving Average | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #163</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL163</small><details><summary>View description</summary><pre>Use the current purchase and up to two previous purchases. See why A’s first three averages are 100, 75 and 60.
+
+Follow the 6 steps in SQL163 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Order each customer’s purchases by day and ID.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 163 all
+
+Lesson guide: 7_tech_solns/SQL163/README.md
+Optional cloud setup: 7_tech_solns/SQL163/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL163</pre></details></section></article><article><a href="7_tech_solns/SQL164/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL164/thumbnail.jpg" alt="SQL164"></a><section><h2>7-Day Rolling Average | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #164</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL164</small><details><summary>View description</summary><pre>Build a calendar window that includes today and the previous six days. See why B’s January order drops out of the February 1 calculation.
+
+Follow the 7 steps in SQL164 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Partition by customer.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 164 all
+
+Lesson guide: 7_tech_solns/SQL164/README.md
+Optional cloud setup: 7_tech_solns/SQL164/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL164</pre></details></section></article><article><a href="7_tech_solns/SQL165/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL165/thumbnail.jpg" alt="SQL165"></a><section><h2>FIRST_VALUE Explained | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #165</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL165</small><details><summary>View description</summary><pre>Show the first purchase beside every order for each customer. Check how sorting by day and ID keeps the first value predictable.
+
+Follow the 5 steps in SQL165 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Partition by customer.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 165 all
+
+Lesson guide: 7_tech_solns/SQL165/README.md
+Optional cloud setup: 7_tech_solns/SQL165/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL165</pre></details></section></article><article><a href="7_tech_solns/SQL166/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL166/thumbnail.jpg" alt="SQL166"></a><section><h2>LAST_VALUE Window Frames | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #166</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL166</small><details><summary>View description</summary><pre>Why might LAST_VALUE return the current amount? Extend the frame to the final row so A’s first order can see the last amount of 30.
+
+Follow the 5 steps in SQL166 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Order each customer’s purchases by day and ID.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 166 all
+
+Lesson guide: 7_tech_solns/SQL166/README.md
+Optional cloud setup: 7_tech_solns/SQL166/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL166</pre></details></section></article><article><a href="7_tech_solns/SQL167/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL167/thumbnail.jpg" alt="SQL167"></a><section><h2>NTILE Quartiles | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #167</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL167</small><details><summary>View description</summary><pre>Divide five employees into four ordered buckets. Find out who receives the extra place and why equal salaries can land in different groups.
+
+Follow the 5 steps in SQL167 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Sort by descending salary then ID.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 167 all
+
+Lesson guide: 7_tech_solns/SQL167/README.md
+Optional cloud setup: 7_tech_solns/SQL167/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL167</pre></details></section></article><article><a href="7_tech_solns/SQL168/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL168/thumbnail.jpg" alt="SQL168"></a><section><h2>PERCENT_RANK Explained | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #168</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL168</small><details><summary>View description</summary><pre>Calculate relative rank from the first position of a tie. Work through the numerator and denominator to see why both salaries of 80 score 0.50.
+
+Follow the 6 steps in SQL168 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Sort pay from lowest to highest.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 168 all
+
+Lesson guide: 7_tech_solns/SQL168/README.md
+Optional cloud setup: 7_tech_solns/SQL168/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL168</pre></details></section></article><article><a href="7_tech_solns/SQL169/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL169/thumbnail.jpg" alt="SQL169"></a><section><h2>CUME_DIST Explained | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #169</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL169</small><details><summary>View description</summary><pre>Four of the five known salaries are at or below 80. Trace how the cumulative distribution gives both tied employees a value of 0.80.
+
+Follow the 6 steps in SQL169 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Order pay from lowest to highest.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 169 all
+
+Lesson guide: 7_tech_solns/SQL169/README.md
+Optional cloud setup: 7_tech_solns/SQL169/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL169</pre></details></section></article><article><a href="7_tech_solns/SQL170/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL170/thumbnail.jpg" alt="SQL170"></a><section><h2>Department Totals with SUM | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #170</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL170</small><details><summary>View description</summary><pre>Display each salary beside its department total. Compare the grouped summary with the window result to see how all five paid employees remain visible.
+
+Follow the 5 steps in SQL170 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Partition by department.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 170 all
+
+Lesson guide: 7_tech_solns/SQL170/README.md
+Optional cloud setup: 7_tech_solns/SQL170/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL170</pre></details></section></article><article><a href="7_tech_solns/SQL171/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL171/thumbnail.jpg" alt="SQL171"></a><section><h2>Share of Department Pay | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #171</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL171</small><details><summary>View description</summary><pre>Dev earns 70 out of HR’s 130. Use a partitioned sum to calculate his 53.85% share and give every employee the correct denominator.
+
+Follow the 6 steps in SQL171 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Partition by department.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 171 all
+
+Lesson guide: 7_tech_solns/SQL171/README.md
+Optional cloud setup: 7_tech_solns/SQL171/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL171</pre></details></section></article><article><a href="7_tech_solns/SQL172/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL172/thumbnail.jpg" alt="SQL172"></a><section><h2>ROWS vs RANGE | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #172</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL172</small><details><summary>View description</summary><pre>Why does Ben’s running total show 210 in one column and 290 in another? Trace how equal salaries affect the two window frames.
+
+Follow the 6 steps in SQL172 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Order salaries from lowest to highest.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 172 all
+
+Lesson guide: 7_tech_solns/SQL172/README.md
+Optional cloud setup: 7_tech_solns/SQL172/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL172</pre></details></section></article><article><a href="7_tech_solns/SQL173/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL173/thumbnail.jpg" alt="SQL173"></a><section><h2>Latest Row with ROW_NUMBER | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #173</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL173</small><details><summary>View description</summary><pre>Remove exact copies, sort versions newest first and keep one row per ID. Learn when you need another sort key to break a timestamp tie.
+
+Follow the 7 steps in SQL173 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Use DISTINCT to remove identical copies.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 173 all
+
+Lesson guide: 7_tech_solns/SQL173/README.md
+Optional cloud setup: 7_tech_solns/SQL173/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL173</pre></details></section></article><article><a href="7_tech_solns/SQL174/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL174/thumbnail.jpg" alt="SQL174"></a><section><h2>Sessionize Orders with LAG | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #174</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL174</small><details><summary>View description</summary><pre>Turn purchase dates into sessions by flagging gaps longer than two days. Follow the flags 1, 0 and 1 into session IDs 1, 1 and 2.
+
+Follow the 7 steps in SQL174 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Use LAG in CTE gaps to get the previous day.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 174 all
+
+Lesson guide: 7_tech_solns/SQL174/README.md
+Optional cloud setup: 7_tech_solns/SQL174/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL174</pre></details></section></article><article><a href="7_tech_solns/SQL175/thumbnail.jpg"><img loading="lazy" src="7_tech_solns/SQL175/thumbnail.jpg" alt="SQL175"></a><section><h2>Gaps and Islands | SQL, Pandas, PySpark, Spark SQL, Azure Databricks, ADF, AWS Glue #175</h2><button onclick="copyText(this,'h2')">Copy title</button> <button onclick="copyText(this,'pre')">Copy description</button> <button onclick="copyText(this,'small')">Copy hashtags</button><small hidden>#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL175</small><details><summary>View description</summary><pre>Group consecutive shopping days into streaks. See why subtracting a row number creates a shared key and how to find each streak’s start, end and length.
+
+Follow the 7 steps in SQL175 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Keep distinct customer dates in CTE days.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 175 all
+
+Lesson guide: 7_tech_solns/SQL175/README.md
+Optional cloud setup: 7_tech_solns/SQL175/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL175</pre></details></section></article></main><script>async function copyText(b,k){let v=b.parentNode.querySelector(k).textContent,old=b.textContent;try{await navigator.clipboard.writeText(v);b.textContent='Copied';setTimeout(()=>b.textContent=old,1300)}catch{prompt('Copy the selected text',v)}}</script>

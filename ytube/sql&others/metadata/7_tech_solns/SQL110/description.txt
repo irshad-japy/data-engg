@@ -1,0 +1,20 @@
+The employee table has six rows, but only five salaries. Run both counts side by side and see exactly which value is skipped.
+
+Follow the 4 steps in SQL110 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Count all rows with COUNT(*).
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 110 all
+
+Lesson guide: 7_tech_solns/SQL110/README.md
+Optional cloud setup: 7_tech_solns/SQL110/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL110

@@ -1,0 +1,20 @@
+Remove exact copies, sort versions newest first and keep one row per ID. Learn when you need another sort key to break a timestamp tie.
+
+Follow the 7 steps in SQL173 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Use DISTINCT to remove identical copies.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 173 all
+
+Lesson guide: 7_tech_solns/SQL173/README.md
+Optional cloud setup: 7_tech_solns/SQL173/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #WindowFunctions #SQL173

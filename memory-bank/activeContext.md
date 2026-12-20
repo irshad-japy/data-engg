@@ -2,7 +2,7 @@
 
 ## Current focus
 
-Cleanup of generated SQL flow artifacts is complete for `7_tech_solns/SQL114` through `SQL175`.
+Cleanup of SQL publishing metadata is complete for `7_tech_solns/SQL101` through `SQL175`.
 
 ## Architecture summary
 
@@ -23,6 +23,8 @@ The practice collection pairs numbered Markdown guides with standalone solution 
 
 ## Recent changes
 
+- Deleted `title.txt`, `description.txt`, `hashtags.txt`, and `thumbnail.jpg` from every directory in the inclusive range `7_tech_solns/SQL101` through `SQL175` (300 files total).
+- Verified that all 75 requested SQL directories remain and none of the four filenames remain in the requested range.
 - Deleted `execution-flow.png` and `flow.mmd` from every directory in the inclusive range `7_tech_solns/SQL114` through `SQL175` (124 files total).
 - Verified that none of those two filenames remain in the requested directory range.
 - Added `guides/PY076.md` and `solutions/py076.py`.

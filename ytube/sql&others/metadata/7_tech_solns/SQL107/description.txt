@@ -1,0 +1,20 @@
+One employee has no department code. Learn how IS NULL finds Fox and why comparing a column to NULL with an equals sign misses the row.
+
+Follow the 4 steps in SQL107 and compare the intermediate results with the final answer.
+
+Practice the same problem across seven technologies
+• SQL (SQLite) — Check the department with IS NULL.
+• Pandas — work through the sample rows with a Python DataFrame.
+• PySpark — apply the transformation with the Spark DataFrame API.
+• Spark SQL — query temporary views and check the output.
+• Azure Databricks — run and validate the Spark SQL notebook.
+• Azure Data Factory (ADF) — orchestrate the Databricks notebook. The guide also includes a visual Mapping Data Flow walkthrough.
+• AWS Glue — read CSV files from S3, run PySpark and write Parquet.
+
+From the data-engg project root, run the four local solutions together
+bash 07_RUN_7_TECH.sh 107 all
+
+Lesson guide: 7_tech_solns/SQL107/README.md
+Optional cloud setup: 7_tech_solns/SQL107/CLOUD.md. Cloud usage may incur charges.
+
+#SQL #Pandas #PySpark #SparkSQL #AzureDatabricks #AzureDataFactory #AWSGlue #LearnSQL #SQL107
